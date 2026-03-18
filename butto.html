@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dangrek&family=Kantumruy+Pro:ital,wght@0,100..700;1,100..700&family=Moulpali&display=swap" rel="stylesheet">
+    <style>
+        *{
+            cursor: pointer;
+            font-family: Dangrek;
+            font-size: 12pt;
+        }
+        .btn{
+            border-radius: 10px;
+            width: 100px;
+            height: 50px;
+            border: none;
+            transition: all 0.3s;
+        }
+        .btn:hover{
+            background-color: rgb(206, 200, 200);
+        }
+        .btn:active{
+            transform: scale(0.5);
+        }
+        .btn-primary{
+            background-color: rgb(237, 81, 211);
+            color: white;
+        }
+        .btn-primary:hover{
+            background-color: aqua;
+        }
+        .btn-Secondary{
+            background-color: rgb(40, 236, 79);
+            
+        }
+        .btn-Secondary:hover{
+            background-color: aqua;
+        }
+        
+        .btn-Danger{
+            
+            background-color: rgb(240, 23, 23);
+           
+        }
+        .btn-Danger:hover{
+            background-color: aliceblue;
+        }
+        .btn-ghost{
+           
+            background-color:white;
+          
+        }
+        .btn-ghost:hover{
+            background-color: rgb(222, 213, 213);
+        }
+        .tn{
+             border: 2px solid black ;
+             border-radius: 10px;
+            width: 100px;
+            height: 50px;
+             transition: all 0.3s;
+        }
+         .tn:hover{
+            background-color: rgb(206, 200, 200);
+        }
+        .tn:active{
+            transform: scale(0.5);
+        }
+        .tn-pri{
+            background-color:hsl(120, 3%, 87%);
+        }
+        .tn-pri:hover{
+            background-color: lightcyan;
+        }
+        .tn-Sec{
+            background-color: hsl(120, 3%, 87%);
+        }
+        .tn-Sec:hover{
+            background-color: lightseagreen;
+        }
+        .tn-Dan{
+            background-color:hsl(120, 3%, 87%);
+        }
+        .tn-Dan:hover{
+            background-color: rgb(185, 95, 95);
+        }
+        
+    </style>
+</head>
+<body>
+    <h1>Default</h1>
+    <button class="btn"> Defualt </button>
+    <h1>Brands Button</h1>
+    <button class="btn btn-primary"> primary </button>
+    <button class="btn btn-Secondary">Secondary</button>
+    <button class="btn btn-Danger">Danger</button>
+    <button class="btn btn-ghost">Ghost</button>
+    <h1>Outline Button</h1>
+    <button class="tn tn-pri">Primary</button>
+     <button class="tn tn-Sec">Secondary</button>
+     <button class="tn tn-Dan">Danger</button>
+</body>
+</html>
